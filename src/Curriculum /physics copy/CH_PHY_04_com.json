@@ -1,0 +1,49 @@
+{
+  "id": "CH_PHY_04",
+  "title": "Linear Momentum and its Conservation",
+  "topics": [
+    {
+      "id": "CH_PHY_04_T01",
+      "title": "Centre of Mass (COM)",
+      "subtopics": [
+        { "title": "Centre of Mass and Centre of Gravity", "difficulty": 2 },
+        { "title": "Localization of Centre of Mass", "difficulty": 2 },
+        { "title": "COM of a Two-Body System", "difficulty": 2 },
+        { "title": "COM of a System of Particles", "difficulty": 3 },
+        { "title": "Displacement of COM in a System", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_04_T02",
+      "title": "COM of Continuous Bodies",
+      "subtopics": [
+        { "title": "COM of Semicircular Ring", "difficulty": 4 },
+        { "title": "COM of Semicircular Disc", "difficulty": 4 },
+        { "title": "COM of Solid Hemisphere", "difficulty": 5 },
+        { "title": "COM of Hollow Hemisphere", "difficulty": 5 },
+        { "title": "COM of Solid Cone", "difficulty": 4 },
+        { "title": "COM of Hollow Cone", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_04_T03",
+      "title": "Linear Momentum & Impulse",
+      "subtopics": [
+        { "title": "Momentum Conservation", "difficulty": 3 },
+        { "title": "Impulse and Momentum Relation", "difficulty": 3 },
+        { "title": "Cases of Mass Variation", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_04_T04",
+      "title": "Collisions",
+      "subtopics": [
+        { "title": "Elastic Collision", "difficulty": 4 },
+        { "title": "Inelastic & Partially Elastic Collision", "difficulty": 3 },
+        { "title": "Two-Dimensional Collisions", "difficulty": 5 },
+        { "title": "Impact Parameter", "difficulty": 5 },
+        { "title": "Super Elastic Collision", "difficulty": 4 }
+      ]
+    }
+  ]
+}

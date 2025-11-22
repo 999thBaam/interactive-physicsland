@@ -1,0 +1,72 @@
+.campus-map-container {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.campus-svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.zoom-controls {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    z-index: 10;
+}
+
+.zoom-btn {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--text-xl);
+    border-radius: var(--radius-sm);
+}
+
+.building {
+    transition: all var(--transition-base);
+    cursor: pointer;
+}
+
+.building:hover {
+    filter: brightness(1.3) drop-shadow(0 0 10px currentColor);
+}
+
+.district-group {
+    transition: opacity var(--transition-base);
+}
+
+.tech-label {
+    pointer-events: none;
+    user-select: none;
+}
+
+/* District-specific styles */
+.district-mechanics .building {
+    stroke: var(--mechanics-blue);
+}
+
+.district-waves .building {
+    stroke: var(--waves-cyan);
+}
+
+.district-electromagnetism .building {
+    stroke: var(--em-purple);
+}
+
+.district-optics .building {
+    stroke: var(--optics-yellow);
+}
+
+.district-modern-physics .building {
+    stroke: var(--modern-magenta);
+}

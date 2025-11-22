@@ -1,0 +1,107 @@
+{
+  "id": "CH_PHY_18",
+  "title": "Electromagnetic Induction",
+  "subtopics": [
+    {
+      "id": "CH_PHY_18_T01",
+      "title": "Faraday's Law of Electromagnetic Induction",
+      "subtopics": [
+        { "title": "Lenz’s Law", "difficulty": 2 },
+        { "title": "Motional EMF in Straight Conductor", "difficulty": 3 },
+        { "title": "Motional EMF by Faraday’s Law", "difficulty": 3 },
+        { "title": "Equivalent Battery Concept", "difficulty": 4 },
+        { "title": "EMF in Rotating Conductor", "difficulty": 4 },
+        { "title": "EMF in Conductor Moving in Different Directions", "difficulty": 4 },
+        { "title": "Random Shaped Wire in Magnetic Field", "difficulty": 4 },
+        { "title": "EMF in Rotating Coil in Magnetic Field", "difficulty": 5 },
+        { "title": "Motional EMF under External Power", "difficulty": 5 }
+      ]
+    },
+    {
+      "id": "CH_PHY_18_T02",
+      "title": "Time Varying Magnetic Fields (TVMF)",
+      "subtopics": [
+        { "title": "Charge Flow due to Magnetic Flux Change", "difficulty": 3 },
+        { "title": "Induced EMF in Coil in Time Varying B-Field", "difficulty": 3 },
+        { "title": "Induced Electric Field in Cylindrical Region", "difficulty": 4 },
+        { "title": "Induced Electric Field Outside Cylinder", "difficulty": 4 },
+        { "title": "Electric Potential in Time Varying B-Field", "difficulty": 5 },
+        { "title": "Eddy Currents", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_18_T03",
+      "title": "Self Induction",
+      "subtopics": [
+        { "title": "Concept of Self Induction", "difficulty": 2 },
+        { "title": "Self Inductance of Solenoid", "difficulty": 3 },
+        { "title": "Inductor Behaviour in Circuits", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_18_T04",
+      "title": "Growth of Current in Inductor",
+      "subtopics": [
+        { "title": "Growth Across Battery (LR Circuit)", "difficulty": 3 },
+        { "title": "Growth Across LR Circuit", "difficulty": 3 },
+        { "title": "Time Constant of LR Circuit", "difficulty": 2 },
+        { "title": "Instantaneous Behaviour", "difficulty": 2 },
+        { "title": "Transient Analysis (Advanced)", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_18_T05",
+      "title": "Energy Stored in an Inductor",
+      "subtopics": [
+        { "title": "Magnetic Field Energy Density", "difficulty": 3 },
+        { "title": "Magnetic Energy in Inductor", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_18_T06",
+      "title": "Decay of Current in RL Circuit",
+      "subtopics": [
+        { "title": "Decay Law", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_18_T07",
+      "title": "Mutual Induction",
+      "subtopics": [
+        { "title": "Total Flux with Mutual Induction", "difficulty": 3 },
+        { "title": "Coefficient of Self & Mutual Induction", "difficulty": 4 },
+        { "title": "Inductors in Series", "difficulty": 3 },
+        { "title": "Inductors in Parallel", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_18_T08",
+      "title": "LC Oscillations",
+      "subtopics": [
+        { "title": "Period of LC Oscillations", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_18_T09",
+      "title": "Magnetic Properties of Matter",
+      "subtopics": [
+        { "title": "Magnetic Moment of Hydrogen Atom", "difficulty": 3 },
+        { "title": "Natural Magnetic Moment in Materials", "difficulty": 3 },
+        { "title": "Diamagnetism", "difficulty": 2 },
+        { "title": "Response to External Magnetic Fields (Diamagnetic)", "difficulty": 3 },
+        { "title": "Magnetic Levitation in Diamagnetic Materials", "difficulty": 4 },
+        { "title": "Paramagnetism", "difficulty": 2 },
+        { "title": "Response of Paramagnetic Materials", "difficulty": 3 },
+        { "title": "Magnetic Induction in Para & Diamagnetic Materials", "difficulty": 3 },
+        { "title": "Magnetization", "difficulty": 3 },
+        { "title": "Magnetic Field Vectors B & H", "difficulty": 4 },
+        { "title": "Magnetic Susceptibility", "difficulty": 3 },
+        { "title": "Curie’s Law", "difficulty": 4 },
+        { "title": "Ferromagnetic Materials", "difficulty": 4 },
+        { "title": "Magnetization of Ferromagnets", "difficulty": 4 },
+        { "title": "Superconductors as Perfect Diamagnets", "difficulty": 5 },
+        { "title": "Magnetic Hysteresis", "difficulty": 5 }
+      ]
+    }
+  ]
+}

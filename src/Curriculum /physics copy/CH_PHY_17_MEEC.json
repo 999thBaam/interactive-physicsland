@@ -1,0 +1,145 @@
+{
+  "id": "CH_PHY_17",
+  "title": "Magnetic Effects of Current & Magnetism",
+  "subtopics": [
+    {
+      "id": "CH_PHY_17_T01",
+      "title": "Biot Savart’s Law",
+      "subtopics": [
+        { "title": "Magnetic Induction Direction by Right Hand Palm Rule", "difficulty": 2 },
+        { "title": "Magnetic Induction due to Moving Charges", "difficulty": 3 },
+        { "title": "Units used for Magnetic Induction", "difficulty": 1 }
+      ]
+    },
+    {
+      "id": "CH_PHY_17_T02",
+      "title": "Magnetic Induction due to Different Current Carrying Conductors",
+      "subtopics": [
+        { "title": "Long Straight Current Carrying Conductor", "difficulty": 2 },
+        { "title": "Finite Length Current Carrying Wire", "difficulty": 3 },
+        { "title": "Semi-Infinite Straight Wire", "difficulty": 3 },
+        { "title": "Magnetic Field at Center of Circular Coil", "difficulty": 2 },
+        { "title": "Magnetic Field at Axial Point of Circular Coil", "difficulty": 3 },
+        { "title": "Helmholtz Coils", "difficulty": 4 },
+        { "title": "Magnetic Field at Center of Circular Arc", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_17_T03",
+      "title": "Magnetic Induction Due to Extended Current Configurations",
+      "subtopics": [
+        { "title": "Magnetic Induction Inside a Long Solenoid", "difficulty": 2 },
+        { "title": "Direction of Magnetic Induction in Solenoid", "difficulty": 1 },
+        { "title": "Semi-Infinite Solenoid", "difficulty": 3 },
+        { "title": "Finite Length Solenoid", "difficulty": 3 },
+        { "title": "Large Toroid", "difficulty": 4 },
+        { "title": "Large Current Carrying Sheet", "difficulty": 4 },
+        { "title": "Revolving Charge Particle", "difficulty": 4 },
+        { "title": "Rotating Charged Disc", "difficulty": 5 }
+      ]
+    },
+    {
+      "id": "CH_PHY_17_T04",
+      "title": "Ampere’s Law",
+      "subtopics": [
+        { "title": "Applications of Ampere’s Law", "difficulty": 4 },
+        { "title": "Magnetic Induction in Long Straight Wire", "difficulty": 2 },
+        { "title": "Magnetic Induction in Long Solenoid", "difficulty": 2 },
+        { "title": "Magnetic Induction in Toroid", "difficulty": 3 },
+        { "title": "Cylindrical Wire", "difficulty": 3 },
+        { "title": "Hollow Cylindrical Wire", "difficulty": 4 },
+        { "title": "Large Current Carrying Sheet", "difficulty": 4 },
+        { "title": "Large Thick Sheet", "difficulty": 4 },
+        { "title": "Unidirectional Magnetic Field", "difficulty": 1 }
+      ]
+    },
+    {
+      "id": "CH_PHY_17_T05",
+      "title": "Electromagnetic Interactions",
+      "subtopics": [
+        { "title": "Electromagnetic Force on a Moving Charge", "difficulty": 3 },
+        { "title": "Direction of Magnetic Force on Moving Charges", "difficulty": 2 },
+        { "title": "Work Done by Magnetic Force", "difficulty": 2 },
+        { "title": "Projection of Charge in Uniform Magnetic Field (Perpendicular)", "difficulty": 3 },
+        { "title": "Projection of Charge from Outside into Uniform Magnetic Field", "difficulty": 4 },
+        { "title": "Projection Parallel to Magnetic Field", "difficulty": 2 },
+        { "title": "Projection at Some Angle to Magnetic Field", "difficulty": 4 },
+        { "title": "Deviation of Charge by Magnetic Field Sector", "difficulty": 5 }
+      ]
+    },
+    {
+      "id": "CH_PHY_17_T06",
+      "title": "Magnetic Force on Current Carrying Conductors",
+      "subtopics": [
+        { "title": "Force on a Wire in Uniform Magnetic Field", "difficulty": 3 },
+        { "title": "Direction of Force on Currents in Magnetic Field", "difficulty": 2 },
+        { "title": "Force Between Two Parallel Current Carrying Wires", "difficulty": 3 },
+        { "title": "Force on Random Shaped Current Carrying Wire", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_17_T07",
+      "title": "Motion of Charged Particle in Electromagnetic Field",
+      "subtopics": [
+        { "title": "Undeviated Motion (E = vB Case)", "difficulty": 3 },
+        { "title": "Cycloidal Motion in Electromagnetic Field", "difficulty": 5 }
+      ]
+    },
+    {
+      "id": "CH_PHY_17_T08",
+      "title": "A Closed Current Carrying Coil in Magnetic Field",
+      "subtopics": [
+        { "title": "Torque on Current Loop in Magnetic Field", "difficulty": 3 },
+        { "title": "Interaction Energy of Current Loop", "difficulty": 4 },
+        { "title": "Work Done in Changing Orientation", "difficulty": 4 },
+        { "title": "Magnetic Flux Through Surface", "difficulty": 3 },
+        { "title": "Stable & Unstable Equilibrium of Current Loop", "difficulty": 5 },
+        { "title": "Moving Coil Galvanometer", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_17_T09",
+      "title": "Magnetic Moment & Angular Momentum of Charged Rotating Bodies",
+      "subtopics": [
+        { "title": "Magnetic Moment of Uniformly Charged Body", "difficulty": 3 },
+        { "title": "Angular Momentum Relation", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_17_T10",
+      "title": "Magnetic Pressure & Field Energy",
+      "subtopics": [
+        { "title": "Magnetic Pressure Concept", "difficulty": 3 },
+        { "title": "Energy Stored in Magnetic Field", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_17_T11",
+      "title": "Classical Magnetism",
+      "subtopics": [
+        { "title": "Pole Strength of Magnetic Pole", "difficulty": 2 },
+        { "title": "Coulomb’s Law for Magnetic Poles", "difficulty": 2 },
+        { "title": "Magnetic Induction in Terms of Force on Poles", "difficulty": 2 },
+        { "title": "Magnetic Induction Due to Magnetic Pole", "difficulty": 3 },
+        { "title": "Bar Magnet Basics", "difficulty": 2 },
+        { "title": "Magnetic Induction on Axis of Bar Magnet", "difficulty": 3 },
+        { "title": "Magnetic Induction on Equatorial Line", "difficulty": 3 },
+        { "title": "Analogy Between Electric & Magnetic Dipoles", "difficulty": 3 },
+        { "title": "Small Current Loop as Magnetic Dipole", "difficulty": 4 },
+        { "title": "Force on Magnetic Dipole in Magnetic Field", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_17_T12",
+      "title": "Terrestrial Magnetism",
+      "subtopics": [
+        { "title": "Direction of Earth’s Magnetic Field", "difficulty": 2 },
+        { "title": "Definitions in Earth’s Magnetic Field", "difficulty": 2 },
+        { "title": "Tangent Galvanometer", "difficulty": 3 },
+        { "title": "Deflection Magnetometer", "difficulty": 4 },
+        { "title": "Earth’s Magnetic Field Units", "difficulty": 1 },
+        { "title": "Angle of Dip", "difficulty": 3 }
+      ]
+    }
+  ]
+}

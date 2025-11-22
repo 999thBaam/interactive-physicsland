@@ -1,0 +1,37 @@
+{
+  "id": "CH_PHY_22",
+  "title": "X-rays",
+  "subtopics": [
+    {
+      "id": "CH_PHY_22_T01",
+      "title": "Introduction to X-Rays",
+      "subtopics": [
+        { "title": "Types of X-rays", "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "CH_PHY_22_T02",
+      "title": "Production Mechanism of X-rays",
+      "subtopics": [
+        { "title": "Continuous X-rays", "difficulty": 3 },
+        { "title": "Production of Continuous X-rays", "difficulty": 3 },
+        { "title": "Characteristic X-rays", "difficulty": 3 },
+        { "title": "Production of Characteristic X-rays", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_22_T03",
+      "title": "Moseley’s Law",
+      "subtopics": [
+        { "title": "Moseley’s Law", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_22_T04",
+      "title": "Applications of X-rays",
+      "subtopics": [
+        { "title": "Applications of X-rays", "difficulty": 2 }
+      ]
+    }
+  ]
+}

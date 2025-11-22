@@ -1,0 +1,108 @@
+{
+  "id": "CH_PHY_25",
+  "title": "Wave Optics",
+  "subtopics": [
+    {
+      "id": "CH_PHY_25_T01",
+      "title": "Wave Theory",
+      "subtopics": [
+        { "title": "Dual Nature of Light", "difficulty": 2 },
+        { "title": "Wavefront of a Light Wave", "difficulty": 3 },
+        { "title": "Huygen’s Wave Theory", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_25_T02",
+      "title": "Interference of Light",
+      "subtopics": [
+        { "title": "Coherent Sources and Condition of Coherence", "difficulty": 3 },
+        { "title": "Theory of Interference of Two Waves", "difficulty": 3 },
+        { "title": "Interference of Two Coherent Waves of Same Amplitude", "difficulty": 3 },
+        { "title": "Intensity at Point of Interference", "difficulty": 4 },
+        { "title": "Condition of Path Difference for Interference", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_25_T03",
+      "title": "Young’s Double Slit Experiment (YDSE)",
+      "subtopics": [
+        { "title": "Analysis of Interference Pattern in YDSE", "difficulty": 4 },
+        { "title": "Bright and Dark Fringe Positions", "difficulty": 4 },
+        { "title": "Light Intensity on Screen in YDSE", "difficulty": 4 },
+        { "title": "Fringe Width in YDSE", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_25_T04",
+      "title": "Modifications in YDSE Setup",
+      "subtopics": [
+        { "title": "Changing Direction of Incident Light", "difficulty": 4 },
+        { "title": "Submerging Setup in Transparent Medium", "difficulty": 4 },
+        { "title": "Path Difference due to Denser Medium in One Path", "difficulty": 4 },
+        { "title": "Thin Transparent Film before One Slit", "difficulty": 4 },
+        { "title": "z-value Concept in YDSE", "difficulty": 5 },
+        { "title": "Use of White Light in YDSE", "difficulty": 5 },
+        { "title": "Changing Slit Width", "difficulty": 4 },
+        { "title": "Fresnel’s Biprism as Limiting Case", "difficulty": 5 },
+        { "title": "Lloyd’s Mirror as Limiting Case", "difficulty": 5 },
+        { "title": "Billet Split Lens as Limiting Case", "difficulty": 5 },
+        { "title": "Interference of Two Converging Coherent Beams", "difficulty": 5 }
+      ]
+    },
+    {
+      "id": "CH_PHY_25_T05",
+      "title": "Interference by Thin Films",
+      "subtopics": [
+        { "title": "Thin Film in Reflected Light (Near Normal)", "difficulty": 4 },
+        { "title": "Thin Film in Transmitted Light (Near Normal)", "difficulty": 4 },
+        { "title": "Thin Liquid Film on Glass", "difficulty": 4 },
+        { "title": "Very Thin Film in Air (Reflected)", "difficulty": 4 },
+        { "title": "Thin Film for Oblique Incidence (Reflected)", "difficulty": 5 },
+        { "title": "Thin Film for Oblique Incidence (Transmitted)", "difficulty": 5 },
+        { "title": "Thin Wedge Shaped Film (Reflected)", "difficulty": 5 },
+        { "title": "Air Wedge", "difficulty": 5 },
+        { "title": "Fringes from Different Air Wedges", "difficulty": 5 },
+        { "title": "Fringes from Different Sources", "difficulty": 5 }
+      ]
+    },
+    {
+      "id": "CH_PHY_25_T06",
+      "title": "Diffraction of Light",
+      "subtopics": [
+        { "title": "Diffraction by Huygen’s Theory", "difficulty": 3 },
+        { "title": "Types of Diffraction", "difficulty": 3 },
+        { "title": "Single Slit Diffraction", "difficulty": 4 },
+        { "title": "Analysis of Single Slit Diffraction", "difficulty": 4 },
+        { "title": "Diffraction Minima (Single Slit)", "difficulty": 4 },
+        { "title": "Diffraction Maxima (Single Slit)", "difficulty": 4 },
+        { "title": "Observing Pattern on Screen", "difficulty": 3 },
+        { "title": "Double Slit vs Single Slit Patterns", "difficulty": 4 },
+        { "title": "Illumination Pattern (Single Slit)", "difficulty": 5 },
+        { "title": "Diffraction by Small Circular Aperture", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_25_T07",
+      "title": "Polarization of Light",
+      "subtopics": [
+        { "title": "Unpolarized and Polarized Light Representation", "difficulty": 3 },
+        { "title": "Circularly and Elliptically Polarized Light", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_25_T08",
+      "title": "Methods of Polarizing Ordinary Light",
+      "subtopics": [
+        { "title": "Polarization by Reflection", "difficulty": 3 },
+        { "title": "Brewster’s Law", "difficulty": 4 },
+        { "title": "Polarization by Refraction", "difficulty": 3 },
+        { "title": "Polarization by Double Refraction", "difficulty": 4 },
+        { "title": "Polarization by Dichroism", "difficulty": 3 },
+        { "title": "Polarization by Scattering", "difficulty": 3 },
+        { "title": "Malus’ Law", "difficulty": 4 },
+        { "title": "Intensity through Polaroid (Polarizer)", "difficulty": 4 },
+        { "title": "Optical Activity of Substances", "difficulty": 5 }
+      ]
+    }
+  ]
+}

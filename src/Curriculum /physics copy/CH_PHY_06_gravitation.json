@@ -1,0 +1,122 @@
+{
+  "id": "CH_PHY_06",
+  "title": "Gravitation",
+  "topics": [
+    {
+      "id": "CH_PHY_06_T01",
+      "title": "Newton's Law of Gravitation",
+      "subtopics": [
+        { "title": "Newton's Law of Universal Gravitation", "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "CH_PHY_06_T02",
+      "title": "Gravitational and Inertial Mass",
+      "subtopics": [
+        { "title": "Definition and Comparison of Masses", "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "CH_PHY_06_T03",
+      "title": "Gravitational Field",
+      "subtopics": [
+        { "title": "Strength of Gravitational Field", "difficulty": 3 },
+        { "title": "Field Due to a Point Mass", "difficulty": 2 },
+        { "title": "Field Due to a Ring", "difficulty": 4 },
+        { "title": "Field Due to a Rod", "difficulty": 4 },
+        { "title": "Field Due to a Circular Arc", "difficulty": 4 },
+        { "title": "Field Due to a Sphere", "difficulty": 3 },
+        { "title": "Field Due to a Long Thread", "difficulty": 4 },
+        { "title": "Field Due to a Long Solid Cylinder", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_06_T04",
+      "title": "Gravitational Lines of Force",
+      "subtopics": [
+        { "title": "Nature of Field Lines", "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "CH_PHY_06_T05",
+      "title": "Gravitational Field Strength of Earth",
+      "subtopics": [
+        { "title": "g on Earth's Surface", "difficulty": 2 },
+        { "title": "g at Height Above Earth's Surface", "difficulty": 2 },
+        { "title": "g at Depth Below Earth's Surface", "difficulty": 3 },
+        { "title": "Effect of Earth's Rotation on g", "difficulty": 3 },
+        { "title": "Effect of Shape of Earth on g", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_06_T06",
+      "title": "Gravitational Potential Energy",
+      "subtopics": [
+        { "title": "Interaction Energy", "difficulty": 3 },
+        { "title": "Potential Energy of a System of Particles", "difficulty": 4 },
+        { "title": "Self-Energy", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_06_T07",
+      "title": "Gravitational Potential",
+      "subtopics": [
+        { "title": "Potential Due to a Point Mass", "difficulty": 3 },
+        { "title": "Potential Due to a Ring", "difficulty": 4 },
+        { "title": "Work Done in a Gravitational Field", "difficulty": 3 },
+        { "title": "Relation Between Field and Potential", "difficulty": 3 },
+        { "title": "Potential Due to a Sphere", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_06_T08",
+      "title": "Gravitational Potential Energy of a Body on Earth",
+      "subtopics": [
+        { "title": "At Earth's Surface", "difficulty": 2 },
+        { "title": "Above Earth's Surface", "difficulty": 3 },
+        { "title": "Inside Earth's Core", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_06_T09",
+      "title": "Satellite and Planetary Motion",
+      "subtopics": [
+        { "title": "Motion of a Satellite in Circular Orbit", "difficulty": 3 },
+        { "title": "Energy of a Satellite in Circular Orbit", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_06_T10",
+      "title": "Satellite in Elliptical Motion",
+      "subtopics": [
+        { "title": "Satellite Motion in Elliptical Orbit", "difficulty": 4 },
+        { "title": "Angular Momentum Conservation", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_06_T11",
+      "title": "Kepler's Laws of Planetary Motion",
+      "subtopics": [
+        { "title": "Kepler's First Law", "difficulty": 2 },
+        { "title": "Kepler's Second Law", "difficulty": 3 },
+        { "title": "Kepler's Third Law", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_06_T12",
+      "title": "Satellite Projection and Escape",
+      "subtopics": [
+        { "title": "Projection of Satellites", "difficulty": 3 },
+        { "title": "Escape Velocity", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_06_T13",
+      "title": "Communication Satellites",
+      "subtopics": [
+        { "title": "Geostationary Satellite and Parking Orbit", "difficulty": 3 },
+        { "title": "Broadcasting Region of a Satellite", "difficulty": 2 }
+      ]
+    }
+  ]
+}

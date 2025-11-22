@@ -1,0 +1,113 @@
+{
+  "id": "CH_PHY_12",
+  "title": "Current Electricity",
+  "topics": [
+    {
+      "id": "CH_PHY_12_T01",
+      "title": "Basics of Electric Current",
+      "subtopics": [
+        { "title": "Meaning of Electric Current", "difficulty": 1 },
+        { "title": "Conventional and Electronic Current", "difficulty": 1 },
+        { "title": "Drift Velocity, Mobility and Relaxation Time", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_12_T02",
+      "title": "Ohm's Law",
+      "subtopics": [
+        { "title": "Variation in Current by Resistance and Voltage", "difficulty": 2 },
+        { "title": "Resistivity and Conductivity", "difficulty": 2 },
+        { "title": "Temperature Dependence of Resistance", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_12_T03",
+      "title": "Electric Cell and EMF",
+      "subtopics": [
+        { "title": "Electromotive Force", "difficulty": 2 },
+        { "title": "Internal Resistance of a Cell", "difficulty": 3 },
+        { "title": "Terminal Voltage", "difficulty": 2 },
+        { "title": "Open Circuit and Closed Circuit Cell Behaviour", "difficulty": 2 },
+        { "title": "Cells in Series", "difficulty": 2 },
+        { "title": "Cells in Parallel", "difficulty": 3 },
+        { "title": "Cells in Mixed Grouping", "difficulty": 4 },
+        { "title": "Maximum Power Transfer Condition", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_12_T04",
+      "title": "Combination of Resistors",
+      "subtopics": [
+        { "title": "Series Combination", "difficulty": 1 },
+        { "title": "Parallel Combination", "difficulty": 2 },
+        { "title": "Series-Parallel Mixed Combination", "difficulty": 3 },
+        { "title": "Potential Division Rule", "difficulty": 3 },
+        { "title": "Current Division Rule", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_12_T05",
+      "title": "Kirchhoff’s Laws & Circuit Solving",
+      "subtopics": [
+        { "title": "Kirchhoff’s Current Law (KCL)", "difficulty": 2 },
+        { "title": "Kirchhoff’s Voltage Law (KVL)", "difficulty": 2 },
+        { "title": "Solving Complex Circuits with KVL/KCL", "difficulty": 4 },
+        { "title": "Shortcut Circuit Modifications", "difficulty": 4 },
+        { "title": "Balanced Wheatstone Bridge", "difficulty": 3 },
+        { "title": "Unbalanced Wheatstone Bridge", "difficulty": 4 },
+        { "title": "Meter Bridge", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_12_T06",
+      "title": "Nodal Analysis & Loop Analysis",
+      "subtopics": [
+        { "title": "Nodal Voltage Method", "difficulty": 4 },
+        { "title": "Solving Multi-loop Circuits", "difficulty": 5 },
+        { "title": "Shortcut Node Elimination Techniques", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_12_T07",
+      "title": "Electrical Energy & Power",
+      "subtopics": [
+        { "title": "Electric Power Formulae", "difficulty": 1 },
+        { "title": "Power Dissipation in Resistors", "difficulty": 2 },
+        { "title": "Joule Heating", "difficulty": 2 },
+        { "title": "I²R, V²/R and VI Forms", "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "CH_PHY_12_T08",
+      "title": "Meter Readings & Instruments",
+      "subtopics": [
+        { "title": "Ammeter and Voltmeter Construction", "difficulty": 3 },
+        { "title": "Series and Parallel Connection Errors", "difficulty": 3 },
+        { "title": "Range Extension of Ammeter", "difficulty": 4 },
+        { "title": "Range Extension of Voltmeter", "difficulty": 4 },
+        { "title": "Potentiometer", "difficulty": 5 },
+        { "title": "Potentiometer Applications: Comparison of EMFs", "difficulty": 5 },
+        { "title": "Potentiometer Application: Internal Resistance Measurement", "difficulty": 5 }
+      ]
+    },
+    {
+      "id": "CH_PHY_12_T09",
+      "title": "Heating Effects & Applications",
+      "subtopics": [
+        { "title": "Heating Effect of Electric Current", "difficulty": 1 },
+        { "title": "Fuse and Safety Devices", "difficulty": 2 },
+        { "title": "Electrical Appliances Power Analysis", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_12_T10",
+      "title": "Special Circuits",
+      "subtopics": [
+        { "title": "Symmetry-based Circuit Solving", "difficulty": 5 },
+        { "title": "Infinite Ladder Networks", "difficulty": 5 },
+        { "title": "Circuits with Multiple Batteries", "difficulty": 4 },
+        { "title": "Switching Circuits and Transients", "difficulty": 4 }
+      ]
+    }
+  ]
+}

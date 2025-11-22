@@ -1,0 +1,73 @@
+{
+  "id": "CH_PHY_19",
+  "title": "Alternating Current",
+  "subtopics": [
+    {
+      "id": "CH_PHY_19_T01",
+      "title": "Alternating Current Basics",
+      "subtopics": [
+        { "title": "Mean or Average Value of AC", "difficulty": 2 },
+        { "title": "Mean Value of Sinusoidal AC", "difficulty": 2 },
+        { "title": "RMS Value of AC", "difficulty": 2 },
+        { "title": "Instantaneous & RMS Comparison", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_19_T02",
+      "title": "AC Circuit Components",
+      "subtopics": [
+        { "title": "Resistor in AC Circuit", "difficulty": 2 },
+        { "title": "Capacitor in AC Circuit", "difficulty": 3 },
+        { "title": "Inductor in AC Circuit", "difficulty": 3 },
+        { "title": "Comparison of AC Elements", "difficulty": 3 },
+        { "title": "Behaviour at High & Low Frequencies", "difficulty": 4 },
+        { "title": "LR Series Circuit", "difficulty": 3 },
+        { "title": "RC Series Circuit", "difficulty": 3 },
+        { "title": "LC Series Circuit", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_19_T03",
+      "title": "Phasor Analysis",
+      "subtopics": [
+        { "title": "Standard Phasors for R, L, C", "difficulty": 2 },
+        { "title": "Phasor Algebra", "difficulty": 3 },
+        { "title": "Phasor Analysis of Resistance", "difficulty": 2 },
+        { "title": "Phasor Analysis of Capacitor", "difficulty": 3 },
+        { "title": "Phasor Analysis of Inductor", "difficulty": 3 },
+        { "title": "Impedance of AC Circuit", "difficulty": 3 },
+        { "title": "Series RL Across AC EMF", "difficulty": 3 },
+        { "title": "Series RC Across AC EMF", "difficulty": 3 },
+        { "title": "Series LC Across AC EMF", "difficulty": 4 },
+        { "title": "Series RLC Across AC EMF", "difficulty": 5 },
+        { "title": "Phase Relations in Series RLC", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_19_T04",
+      "title": "Power in AC Circuits",
+      "subtopics": [
+        { "title": "Average Power", "difficulty": 2 },
+        { "title": "Wattless Current", "difficulty": 3 },
+        { "title": "Maximum Power Condition", "difficulty": 4 },
+        { "title": "Resonance in AC Circuits", "difficulty": 5 },
+        { "title": "Variation of Current with Frequency", "difficulty": 4 },
+        { "title": "Half Power Frequencies", "difficulty": 4 },
+        { "title": "Bandwidth", "difficulty": 3 },
+        { "title": "Quality Factor", "difficulty": 4 },
+        { "title": "Selectivity in Resonance", "difficulty": 4 },
+        { "title": "Parallel RLC Circuit", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_19_T05",
+      "title": "Transformer",
+      "subtopics": [
+        { "title": "Power Relations", "difficulty": 3 },
+        { "title": "Types of Transformers", "difficulty": 2 },
+        { "title": "Losses in Transformer", "difficulty": 3 },
+        { "title": "Efficiency of Transformer", "difficulty": 4 }
+      ]
+    }
+  ]
+}

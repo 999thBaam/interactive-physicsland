@@ -1,0 +1,58 @@
+{
+  "id": "CH_PHY_08",
+  "title": "Heat and Thermal Expansion",
+  "topics": [
+    {
+      "id": "CH_PHY_08_T01",
+      "title": "Heat and Temperature",
+      "subtopics": [
+        { "title": "Thermal Partitions", "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "CH_PHY_08_T02",
+      "title": "Temperature and States of Matter",
+      "subtopics": [
+        { "title": "Temperature and Physical States", "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "CH_PHY_08_T03",
+      "title": "Thermometry",
+      "subtopics": [
+        { "title": "Thermometers and Scales", "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "CH_PHY_08_T04",
+      "title": "Thermal Equilibrium",
+      "subtopics": [
+        { "title": "Zeroth Law and Equilibrium", "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "CH_PHY_08_T05",
+      "title": "Thermal Expansion",
+      "subtopics": [
+        { "title": "Linear Expansion", "difficulty": 2 },
+        { "title": "Stress in Objects Due to Thermal Expansion", "difficulty": 3 },
+        { "title": "Pendulum Clock Time Variation", "difficulty": 3 },
+        { "title": "Superficial Expansion", "difficulty": 2 },
+        { "title": "Cubical/Volume Expansion", "difficulty": 2 },
+        { "title": "Density Variation by Temperature", "difficulty": 2 },
+        { "title": "Weight Thermometer", "difficulty": 3 },
+        { "title": "Isotropic vs Anisotropic Expansion", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_08_T06",
+      "title": "Calorimetry",
+      "subtopics": [
+        { "title": "Specific Heat and Heat Absorption", "difficulty": 2 },
+        { "title": "Mechanical Equivalent of Heat", "difficulty": 3 },
+        { "title": "Water Equivalent of Substance", "difficulty": 3 },
+        { "title": "Phase Transformation", "difficulty": 3 }
+      ]
+    }
+  ]
+}

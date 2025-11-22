@@ -1,0 +1,67 @@
+{
+  "id": "CH_PHY_05",
+  "title": "Rigid Bodies and Rotational Motion",
+  "topics": [
+    {
+      "id": "CH_PHY_05_T01",
+      "title": "Rotational Kinematics",
+      "subtopics": [
+        { "title": "Basics of Rotational Motion", "difficulty": 2 },
+        { "title": "Angular Displacement, Velocity & Acceleration", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_05_T02",
+      "title": "Moment of Inertia",
+      "subtopics": [
+        { "title": "Definition of Moment of Inertia", "difficulty": 2 },
+        { "title": "Perpendicular Axis Theorem", "difficulty": 3 },
+        { "title": "Parallel Axis Theorem", "difficulty": 3 },
+        { "title": "M.I. of Simple Bodies", "difficulty": 4 },
+        { "title": "M.I. of Composite Bodies", "difficulty": 5 }
+      ]
+    },
+    {
+      "id": "CH_PHY_05_T03",
+      "title": "Torque and Angular Momentum",
+      "subtopics": [
+        { "title": "Torque and Rotational Analogue of Force", "difficulty": 3 },
+        { "title": "Angular Momentum", "difficulty": 4 },
+        { "title": "Relation Between Torque & Angular Momentum", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_05_T04",
+      "title": "Dynamics of Rotational Motion",
+      "subtopics": [
+        { "title": "Rolling Motion", "difficulty": 4 },
+        { "title": "Pure Rolling Condition", "difficulty": 4 },
+        { "title": "Rolling Without Slipping", "difficulty": 5 }
+      ]
+    },
+    {
+      "id": "CH_PHY_05_T05",
+      "title": "Work & Energy in Rotational Motion",
+      "subtopics": [
+        { "title": "Rotational Kinetic Energy", "difficulty": 3 },
+        { "title": "Work-Energy Principle in Rotation", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_05_T06",
+      "title": "Rigid Body Rotation",
+      "subtopics": [
+        { "title": "Rotation About a Fixed Axis", "difficulty": 3 },
+        { "title": "General Rigid Body Motion", "difficulty": 5 }
+      ]
+    },
+    {
+      "id": "CH_PHY_05_T07",
+      "title": "Rotational Collisions",
+      "subtopics": [
+        { "title": "Elastic Collisions Involving Rotation", "difficulty": 5 },
+        { "title": "Inelastic Collisions Involving Rotation", "difficulty": 4 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "id": "CH_PHY_24",
+  "title": "Geometrical Optics",
+  "subtopics": [
+    {
+      "id": "CH_PHY_24_T01",
+      "title": "Understanding a Light Ray and Light Beams",
+      "subtopics": [
+        { "title": "Different Types of Light Rays", "difficulty": 1 },
+        { "title": "Different Types of Light Beams", "difficulty": 1 }
+      ]
+    },
+    {
+      "id": "CH_PHY_24_T02",
+      "title": "Reflection of Light",
+      "subtopics": [
+        { "title": "Regular or Specular Reflection", "difficulty": 1 },
+        { "title": "Irregular or Diffused Reflection", "difficulty": 1 },
+        { "title": "How we see an object in our surrounding", "difficulty": 2 },
+        { "title": "Laws of Reflection", "difficulty": 2 },
+        { "title": "Vector Analysis of Laws of Reflection", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_24_T03",
+      "title": "Understanding Object and Image in Geometrical Optics",
+      "subtopics": [
+        { "title": "Object in Geometrical Optics", "difficulty": 1 },
+        { "title": "Image in Geometrical Optics", "difficulty": 1 }
+      ]
+    },
+    {
+      "id": "CH_PHY_24_T04",
+      "title": "Reflection and Image Formation by a Plane Mirror",
+      "subtopics": [
+        { "title": "Reflection and Image Formation by a Plane Mirror", "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "CH_PHY_24_T05",
+      "title": "Field of View for Image formed by a Plane Mirror",
+      "subtopics": [
+        { "title": "Field of View of an Image", "difficulty": 3 },
+        { "title": "Field of View of a Mirror for an Observer", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_24_T06",
+      "title": "Characteristics of Image formed by a Plane Mirror",
+      "subtopics": [
+        { "title": "Characteristic-1 of Image Formation by a Plane Mirror", "difficulty": 2 },
+        { "title": "Characteristic-2 of Image Formation by a Plane Mirror", "difficulty": 2 },
+        { "title": "Characteristic-3 of Image Formation by a Plane Mirror", "difficulty": 2 },
+        { "title": "Characteristic-4 of Image Formation by a Plane Mirror", "difficulty": 2 },
+        { "title": "Characteristic-5 of Image Formation by a Plane Mirror", "difficulty": 2 },
+        { "title": "Characteristic-6 of Image Formation by a Plane Mirror", "difficulty": 2 },
+        { "title": "Characteristic-7 of Image Formation by a Plane Mirror", "difficulty": 2 },
+        { "title": "Characteristic-8 of Image Formation by a Plane Mirror", "difficulty": 2 },
+        { "title": "Characteristic-9 of Image Formation by a Plane Mirror", "difficulty": 2 },
+        { "title": "Characteristic-10 of Image Formation by a Plane Mirror", "difficulty": 2 },
+        { "title": "Characteristic-11 of Image Formation by a Plane Mirror", "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "CH_PHY_24_T07",
+      "title": "Understanding Shadow Formation",
+      "subtopics": [
+        { "title": "Umbra and Penumbra Regions", "difficulty": 2 },
+        { "title": "Antumbra Region", "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "CH_PHY_24_T08",
+      "title": "Spherical Mirrors",
+      "subtopics": [
+        { "title": "Standard Terms related to Spherical Mirrors", "difficulty": 2 },
+        { "title": "Focal Length of a Spherical Mirror", "difficulty": 2 },
+        { "title": "Image Formation using Paraxial Rays", "difficulty": 3 },
+        { "title": "Standard Reflected Rays for Spherical Mirrors", "difficulty": 3 },
+        { "title": "Relation between f and R", "difficulty": 2 },
+        { "title": "Image Formation by Concave Mirrors", "difficulty": 3 },
+        { "title": "Image Formation by Convex Mirrors", "difficulty": 3 },
+        { "title": "Image of Extended Object in Spherical Mirror", "difficulty": 3 },
+        { "title": "Image on Screen (Real Image Condition)", "difficulty": 3 },
+        { "title": "Sign Convention", "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "CH_PHY_24_T09",
+      "title": "Analysis of Image Formation by Spherical Mirrors",
+      "subtopics": [
+        { "title": "Mirror Formula for Location of Image", "difficulty": 3 },
+        { "title": "Nature of Image Produced", "difficulty": 3 },
+        { "title": "Magnification Formula", "difficulty": 3 },
+        { "title": "Relation in Nature and Orientation of Image", "difficulty": 3 },
+        { "title": "Longitudinal Magnification", "difficulty": 4 },
+        { "title": "Superficial Magnification", "difficulty": 4 },
+        { "title": "Variation Curves (v vs u)", "difficulty": 4 },
+        { "title": "Effect of Moving Object/Mirror", "difficulty": 4 },
+        { "title": "Effect of Shifting Principal Axis", "difficulty": 4 },
+        { "title": "Image Formation of Distant Objects", "difficulty": 3 },
+        { "title": "Reversibility of Light", "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "CH_PHY_24_T10",
+      "title": "Refraction of Light",
+      "subtopics": [
+        { "title": "Absolute Refractive Index of a Medium", "difficulty": 2 },
+        { "title": "Relative Refractive Index of a Medium", "difficulty": 2 },
+        { "title": "Laws of Refraction", "difficulty": 2 },
+        { "title": "Vector Form of Snell’s Law", "difficulty": 3 },
+        { "title": "Refraction at a Plane Surface (Image Formation)", "difficulty": 3 },
+        { "title": "Object in Denser Medium seen from Air", "difficulty": 3 },
+        { "title": "Object in Air seen from Denser Medium", "difficulty": 3 },
+        { "title": "Shift due to Glass Slab", "difficulty": 3 },
+        { "title": "Shift due to Hollow Thin-Walled Glass Box", "difficulty": 4 },
+        { "title": "Lateral Displacement by Glass Slab", "difficulty": 3 },
+        { "title": "Multiple Glass Slabs Lateral Displacement", "difficulty": 4 },
+        { "title": "Reflection by a Thick Mirror", "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "CH_PHY_24_T11",
+      "title": "Refraction by Spherical Surfaces",
+      "subtopics": [
+        { "title": "Analysis of Image Formation by Spherical Surfaces", "difficulty": 4 },
+        { "title": "Lateral Magnification by Refraction", "difficulty": 4 },
+        { "title": "Longitudinal Magnification", "difficulty": 4 },
+        { "title": "Effect of Motion of Object/Refracting Surface", "difficulty": 5 }
+      ]
+    },
+    {
+      "id": "CH_PHY_24_T12",
+      "title": "Total Internal Reflection",
+      "subtopics": [
+        { "title": "Refraction from Denser Medium to Air", "difficulty": 3 },
+        { "title": "Grazing Incidence Cases", "difficulty": 3 },
+        { "title": "Varying Refractive Index Medium", "difficulty": 4 },
+        { "title": "TIR in Varying Refractive Index Medium", "difficulty": 5 },
+        { "title": "Trajectory of Light Ray in Varying n Medium", "difficulty": 5 }
+      ]
+    },
+    {
+      "id": "CH_PHY_24_T13",
+      "title": "Prism",
+      "subtopics": [
+        { "title": "Trihedral Prism Refraction", "difficulty": 3 },
+        { "title": "Deviation by Small Angled Prism", "difficulty": 3 },
+        { "title": "Maximum Deviation Condition", "difficulty": 4 },
+        { "title": "Condition to pass through Prism", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_24_T14",
+      "title": "Thin Lenses",
+      "subtopics": [
+        { "title": "Converging and Diverging Behaviour", "difficulty": 2 },
+        { "title": "Primary and Secondary Focus", "difficulty": 3 },
+        { "title": "Standard Rays for Thin Lenses", "difficulty": 3 },
+        { "title": "Image Formation by Convex Lenses", "difficulty": 3 },
+        { "title": "Image Formation by Concave Lenses", "difficulty": 3 },
+        { "title": "Focal Length of a Thin Lens", "difficulty": 3 },
+        { "title": "Focal Length of Different Standard Lenses", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_24_T15",
+      "title": "Analysis of Image Formation by Thin Lenses",
+      "subtopics": [
+        { "title": "Lateral Magnification", "difficulty": 3 },
+        { "title": "Longitudinal Magnification", "difficulty": 4 },
+        { "title": "Variation Curves (v vs u)", "difficulty": 4 },
+        { "title": "Effect of Motion of Object and Lens", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_24_T16",
+      "title": "Optical Power of Thin Lens or Spherical Mirror",
+      "subtopics": [
+        { "title": "Combination of Thin Lenses", "difficulty": 3 },
+        { "title": "Combination of Lenses and Mirrors", "difficulty": 4 },
+        { "title": "Deviation by Thin Lens", "difficulty": 3 },
+        { "title": "Two Thin Lenses with Separation", "difficulty": 4 },
+        { "title": "Multiple Images with Composite Lens", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_24_T17",
+      "title": "Lens and Mirrors Submerged in a Transparent Medium",
+      "subtopics": [
+        { "title": "Lens and Mirrors Submerged in Medium", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_24_T18",
+      "title": "Displacement Method Experiment (Convex Lens)",
+      "subtopics": [
+        { "title": "Condition for Real Image by Thin Convex Lens", "difficulty": 3 },
+        { "title": "Displacement Method Experiment", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_24_T19",
+      "title": "Dispersion of Light",
+      "subtopics": [
+        { "title": "Dispersion through Glass Slab", "difficulty": 3 },
+        { "title": "Dispersion through Glass Prism", "difficulty": 3 },
+        { "title": "Dispersive Power of Prism Material", "difficulty": 4 },
+        { "title": "Dispersion Analysis for Small Angled Prism", "difficulty": 4 },
+        { "title": "Achromatic Prism Combination", "difficulty": 4 },
+        { "title": "Direct Vision Prism Combination", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_24_T20",
+      "title": "Optical Aberrations",
+      "subtopics": [
+        { "title": "Spherical Aberrations", "difficulty": 3 },
+        { "title": "Reduction of Spherical Aberrations", "difficulty": 4 },
+        { "title": "Chromatic Aberration", "difficulty": 4 },
+        { "title": "Achromatic Combination of Lenses", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_24_T21",
+      "title": "Optical Instruments",
+      "subtopics": [
+        { "title": "The Human Eye", "difficulty": 2 },
+        { "title": "Camera", "difficulty": 2 },
+        { "title": "Angular Size of Objects and Images", "difficulty": 3 },
+        { "title": "Simple Microscope", "difficulty": 3 },
+        { "title": "Magnification of Simple Microscope", "difficulty": 3 },
+        { "title": "Compound Microscope", "difficulty": 4 },
+        { "title": "Magnifying Power of Compound Microscope", "difficulty": 4 },
+        { "title": "Tube Length of Compound Microscope", "difficulty": 4 },
+        { "title": "Refracting Astronomical Telescope", "difficulty": 4 },
+        { "title": "Magnifying Power of Refracting Telescope", "difficulty": 4 },
+        { "title": "Tube Length of Refracting Telescope", "difficulty": 4 },
+        { "title": "Reflecting Telescope", "difficulty": 4 },
+        { "title": "Terrestrial Telescope", "difficulty": 3 },
+        { "title": "Galilean Telescope", "difficulty": 3 }
+      ]
+    }
+  ]
+}

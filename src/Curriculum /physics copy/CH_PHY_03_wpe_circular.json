@@ -1,0 +1,78 @@
+{
+  "id": "CH_PHY_03",
+  "title": "Work, Energy and Power",
+  "topics": [
+    {
+      "id": "CH_PHY_03_T01",
+      "title": "Work",
+      "subtopics": [
+        { "title": "Positive and Negative Work", "difficulty": 1 }
+      ]
+    },
+    {
+      "id": "CH_PHY_03_T02",
+      "title": "Work by a Variable Force",
+      "subtopics": [
+        { "title": "Graphical Analysis of Work Done", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_03_T03",
+      "title": "Work-Energy Theorem",
+      "subtopics": [
+        { "title": "General Work-Energy Relation", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_03_T04",
+      "title": "Power",
+      "subtopics": [
+        { "title": "Instantaneous and Average Power", "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "CH_PHY_03_T05",
+      "title": "Circular Motion Basics",
+      "subtopics": [
+        { "title": "Angular Coordinate, Velocity and Acceleration", "difficulty": 3 },
+        { "title": "Kinematics of Circular Motion", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_03_T06",
+      "title": "Tangential and Normal Acceleration",
+      "subtopics": [
+        { "title": "Centripetal Acceleration", "difficulty": 3 },
+        { "title": "Normal Acceleration in General 2D Motion", "difficulty": 4 },
+        { "title": "Force for Circular Motion", "difficulty": 4 },
+        { "title": "Concept of Centrifugal Force", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_03_T07",
+      "title": "Vertical Circular Motion",
+      "subtopics": [
+        { "title": "Energy-Based Analysis", "difficulty": 5 },
+        { "title": "Projection Cases", "difficulty": 4 },
+        { "title": "Motion on Outer Surface of a Sphere", "difficulty": 5 }
+      ]
+    },
+    {
+      "id": "CH_PHY_03_T08",
+      "title": "Horizontal Circular Motion",
+      "subtopics": [
+        { "title": "Banking of Roads/Tracks", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_03_T09",
+      "title": "Potential Energy and Conservative Forces",
+      "subtopics": [
+        { "title": "Relation Between Force & Potential Energy", "difficulty": 4 },
+        { "title": "Conservative Force in 3D", "difficulty": 4 },
+        { "title": "Work in Conservative and Non-Conservative Fields", "difficulty": 3 },
+        { "title": "Stable, Unstable & Neutral Equilibrium", "difficulty": 3 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "CH_PHY_23",
+  "title": "Nuclear Physics and Radioactivity",
+  "subtopics": [
+    {
+      "id": "CH_PHY_23_T01",
+      "title": "Composition and Structure of the Nucleus",
+      "subtopics": [
+        {
+          "title": "Size of a Nucleus",
+          "difficulty": 2
+        },
+        {
+          "title": "Strong Nuclear Force and Stability of Nucleus",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "CH_PHY_23_T02",
+      "title": "Nuclear Binding Energy",
+      "subtopics": [
+        {
+          "title": "Mass Energy Equivalence",
+          "difficulty": 3
+        },
+        {
+          "title": "Binding Energy Per Nucleon",
+          "difficulty": 3
+        },
+        {
+          "title": "Variation of Binding Energy per Nucleon with Mass Number",
+          "difficulty": 4
+        }
+      ]
+    },
+    {
+      "id": "CH_PHY_23_T03",
+      "title": "Radioactivity",
+      "subtopics": [
+        {
+          "title": "Measurement of Radioactivity",
+          "difficulty": 3
+        },
+        {
+          "title": "Fundamental Laws of Radioactivity",
+          "difficulty": 2
+        },
+        {
+          "title": "Radioactive Decay Law",
+          "difficulty": 3
+        },
+        {
+          "title": "Half Life Time",
+          "difficulty": 3
+        },
+        {
+          "title": "Alternate Form of Decay Equation (Half Life)",
+          "difficulty": 4
+        },
+        {
+          "title": "Mean Life Time",
+          "difficulty": 3
+        },
+        {
+          "title": "Calculation of Mean Life Time for a Radioactive Element",
+          "difficulty": 4
+        }
+      ]
+    },
+    {
+      "id": "CH_PHY_23_T04",
+      "title": "Radioactive Series",
+      "subtopics": [
+        {
+          "title": "Radioactive Equilibrium",
+          "difficulty": 4
+        },
+        {
+          "title": "Simultaneous Decay Modes of a Radioactive Element",
+          "difficulty": 4
+        },
+        {
+          "title": "Accumulation of a Radioactive Element in Radioactive Series",
+          "difficulty": 5
+        }
+      ]
+    },
+    {
+      "id": "CH_PHY_23_T05",
+      "title": "Nuclear Reactions",
+      "subtopics": [
+        {
+          "title": "Q-Value of Nuclear Reaction",
+          "difficulty": 4
+        }
+      ]
+    },
+    {
+      "id": "CH_PHY_23_T06",
+      "title": "Nuclear Fission",
+      "subtopics": [
+        {
+          "title": "Fission of Uranium Isotopes and Chain Reaction",
+          "difficulty": 4
+        },
+        {
+          "title": "Liquid Drop Model",
+          "difficulty": 4
+        }
+      ]
+    },
+    {
+      "id": "CH_PHY_23_T07",
+      "title": "Nuclear Fusion",
+      "subtopics": [
+        {
+          "title": "Nuclear Fusion",
+          "difficulty": 4
+        }
+      ]
+    },
+    {
+      "id": "CH_PHY_23_T08",
+      "title": "Properties of Radioactive Radiations",
+      "subtopics": [
+        {
+          "title": "Alpha Decay",
+          "difficulty": 3
+        },
+        {
+          "title": "Beta Decay",
+          "difficulty": 3
+        },
+        {
+          "title": "Apparent Violation of Conservation Laws in β-decay",
+          "difficulty": 5
+        },
+        {
+          "title": "Pauli’s Neutrino Hypothesis",
+          "difficulty": 4
+        },
+        {
+          "title": "Mass Defect Calculation for β-decay",
+          "difficulty": 4
+        },
+        {
+          "title": "Gamma Decay",
+          "difficulty": 3
+        }
+      ]
+    }
+  ]
+}

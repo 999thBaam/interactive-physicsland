@@ -1,0 +1,266 @@
+{
+    "id": "CH_PHY_11",
+    "title": "Capacitance",
+    "topics": [
+        {
+            "id": "CH_PHY_11_T01",
+            "title": "Capacitance of a Conductor or a System of Conductors",
+            "subtopics": [
+                {
+                    "title": "Capacitance of an Isolated Conducting Sphere",
+                    "difficulty": 2
+                },
+                {
+                    "title": "Relation in Capacitance and Maximum Capacity of Holding Charge for a Conductor",
+                    "difficulty": 2
+                },
+                {
+                    "title": "Charge Sharing Between Two Isolated Conductors",
+                    "difficulty": 3
+                },
+                {
+                    "title": "Effect of Placing a Conductor Near Other Conductors on its Capacitance",
+                    "difficulty": 3
+                },
+                {
+                    "title": "Capacitance of a Capacitor",
+                    "difficulty": 2
+                },
+                {
+                    "title": "Capacitance of a Spherical Capacitor",
+                    "difficulty": 3
+                },
+                {
+                    "title": "Capacitance of a Sphere Capacitor",
+                    "difficulty": 3
+                },
+                {
+                    "title": "Capacitance of a Cylindrical Capacitor",
+                    "difficulty": 3
+                },
+                {
+                    "title": "Capacitance of a Wire Capacitor",
+                    "difficulty": 3
+                },
+                {
+                    "title": "Capacitance of a Parallel Plate Capacitor",
+                    "difficulty": 3
+                }
+            ]
+        },
+        {
+            "id": "CH_PHY_11_T02",
+            "title": "Working of a Parallel Plate Capacitor",
+            "subtopics": [
+                {
+                    "title": "Charging of a Parallel Plate Capacitor",
+                    "difficulty": 2
+                },
+                {
+                    "title": "Unequal Charges on Capacitor Plates Connected Across a Battery",
+                    "difficulty": 3
+                },
+                {
+                    "title": "Energy Stored in a Parallel Plate Capacitor",
+                    "difficulty": 3
+                },
+                {
+                    "title": "Heat Dissipation in Charging of a Parallel Plate Capacitor",
+                    "difficulty": 4
+                },
+                {
+                    "title": "Force Between Plates of a Parallel Plate Capacitor",
+                    "difficulty": 4
+                }
+            ]
+        },
+        {
+            "id": "CH_PHY_11_T03",
+            "title": "Grouping of Parallel Plate Capacitors",
+            "subtopics": [
+                {
+                    "title": "Equivalent Capacitance of a Group of Capacitors",
+                    "difficulty": 3
+                },
+                {
+                    "title": "Parallel Combination of Capacitors",
+                    "difficulty": 3
+                },
+                {
+                    "title": "Series Combination of Capacitors",
+                    "difficulty": 3
+                },
+                {
+                    "title": "Combination of N Identical Capacitors",
+                    "difficulty": 4
+                },
+                {
+                    "title": "Potential Distribution in Series Combination",
+                    "difficulty": 4
+                },
+                {
+                    "title": "Effective Capacitance of a System of Parallel Plates",
+                    "difficulty": 4
+                },
+                {
+                    "title": "Variable Capacitor",
+                    "difficulty": 3
+                },
+                {
+                    "title": "Types of Spherical Capacitors",
+                    "difficulty": 3
+                }
+            ]
+        },
+        {
+            "id": "CH_PHY_11_T04",
+            "title": "Nodal Analysis of Capacitive Circuits",
+            "subtopics": [
+                {
+                    "title": "Solving Capacitive Circuits",
+                    "difficulty": 4
+                },
+                {
+                    "title": "Step by Step Solving Using Nodal Analysis",
+                    "difficulty": 4
+                },
+                {
+                    "title": "Alternative Way of Writing Nodal Equations",
+                    "difficulty": 4
+                },
+                {
+                    "title": "Wheatstone Bridge and its Analysis",
+                    "difficulty": 5
+                },
+                {
+                    "title": "Balancing Condition of Wheatstone Bridge",
+                    "difficulty": 5
+                },
+                {
+                    "title": "Alternative Circuit Arrangements of Wheatstone Bridge",
+                    "difficulty": 5
+                },
+                {
+                    "title": "Ladder Networks",
+                    "difficulty": 5
+                },
+                {
+                    "title": "Effect of a Multiplying Factor on Equivalent Capacitance",
+                    "difficulty": 4
+                }
+            ]
+        },
+        {
+            "id": "CH_PHY_11_T05",
+            "title": "Symmetry Circuits",
+            "subtopics": [
+                {
+                    "title": "Solving Symmetry Circuit by Nodal Analysis",
+                    "difficulty": 5
+                },
+                {
+                    "title": "Solving Symmetry Circuits Using Circuit Modification",
+                    "difficulty": 5
+                }
+            ]
+        },
+        {
+            "id": "CH_PHY_11_T06",
+            "title": "Charge Distribution Between Capacitors in Series and Parallel",
+            "subtopics": [
+                {
+                    "title": "Charged Capacitors Connected in Series",
+                    "difficulty": 4
+                },
+                {
+                    "title": "Charged Capacitors Connected in Parallel",
+                    "difficulty": 4
+                }
+            ]
+        },
+        {
+            "id": "CH_PHY_11_T07",
+            "title": "Circuits Containing More Than One Battery",
+            "subtopics": [
+                {
+                    "title": "Branch Manipulation in Capacitive Circuits",
+                    "difficulty": 5
+                },
+                {
+                    "title": "Circuit Analysis Using Method of Flow of Charges",
+                    "difficulty": 5
+                }
+            ]
+        },
+        {
+            "id": "CH_PHY_11_T08",
+            "title": "Effect of Switching in Capacitive Circuits",
+            "subtopics": [
+                {
+                    "title": "Charge Flow in a Part of Circuit due to Switching",
+                    "difficulty": 5
+                },
+                {
+                    "title": "Heat Produced due to Switching in a Circuit",
+                    "difficulty": 5
+                }
+            ]
+        },
+        {
+            "id": "CH_PHY_11_T09",
+            "title": "Dielectrics in Capacitors",
+            "subtopics": [
+                {
+                    "title": "Dielectric Insertion in a Capacitor Connected to a Battery",
+                    "difficulty": 4
+                },
+                {
+                    "title": "Insertion of Multiple Dielectrics in a Parallel Plate Capacitor",
+                    "difficulty": 5
+                },
+                {
+                    "title": "Partial Filling of a Dielectric in a Capacitor",
+                    "difficulty": 5
+                },
+                {
+                    "title": "Capacitance Calculation by Variation of Parameters",
+                    "difficulty": 4
+                },
+                {
+                    "title": "Capacitance of a Spherical Capacitor by Variation of Parameters",
+                    "difficulty": 4
+                },
+                {
+                    "title": "Bound Charges on Dielectric Surface",
+                    "difficulty": 4
+                },
+                {
+                    "title": "Effect of Insertion of Dielectric Slab in a Capacitor Connected to a Battery",
+                    "difficulty": 4
+                },
+                {
+                    "title": "Effect of Dielectric Insertion in a Charged Capacitor not Connected to a Battery",
+                    "difficulty": 5
+                },
+                {
+                    "title": "Force on Dielectric Slab during Insertion in a Capacitor",
+                    "difficulty": 5
+                },
+                {
+                    "title": "Dielectric Breakdown in a Capacitor",
+                    "difficulty": 4
+                }
+            ]
+        },
+        {
+            "id": "CH_PHY_11_T10",
+            "title": "Current in a Capacitor",
+            "subtopics": [
+                {
+                    "title": "Current in a Capacitor",
+                    "difficulty": 3
+                }
+            ]
+        }
+    ]
+}

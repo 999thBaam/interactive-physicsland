@@ -1,0 +1,47 @@
+{
+  "id": "CH_PHY_11",
+  "title": "Heat Transfer",
+  "topics": [
+    {
+      "id": "CH_PHY_11_T01",
+      "title": "Conduction of Heat",
+      "subtopics": [
+        { "title": "Analysis of Heat Conduction in Steady State", "difficulty": 3 },
+        { "title": "Heat Transfer Before Steady State", "difficulty": 4 },
+        { "title": "Thermal Resistance and Ohm's Law in Conduction", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_11_T02",
+      "title": "Convection of Heat",
+      "subtopics": [
+        { "title": "Convection Mechanism and Applications", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_11_T03",
+      "title": "Radiation of Heat",
+      "subtopics": [
+        { "title": "Prevost Theory", "difficulty": 2 },
+        { "title": "Kirchhoff's Law", "difficulty": 3 },
+        { "title": "Stefan-Boltzmann Law", "difficulty": 3 },
+        { "title": "Solar Constant", "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "CH_PHY_11_T04",
+      "title": "Newton's Law of Cooling",
+      "subtopics": [
+        { "title": "Average Form of Newton's Law of Cooling", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_11_T05",
+      "title": "Black Body Radiation Spectrum",
+      "subtopics": [
+        { "title": "Planck's Radiation Theory and Proofs of Wien & Stefan Laws", "difficulty": 5 },
+        { "title": "Practical Applications of Kirchhoff's Law", "difficulty": 3 }
+      ]
+    }
+  ]
+}

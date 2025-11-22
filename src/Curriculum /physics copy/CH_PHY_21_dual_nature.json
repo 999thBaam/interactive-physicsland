@@ -1,0 +1,74 @@
+{
+  "id": "CH_PHY_21",
+  "title": "Photo Electric Effect & Matter Waves",
+  "subtopics": [
+    {
+      "id": "CH_PHY_21_T01",
+      "title": "Electron Emission Processes",
+      "subtopics": [
+        { "title": "Thermionic Emission", "difficulty": 2 },
+        { "title": "Photoelectric Emission", "difficulty": 2 },
+        { "title": "Secondary Emission", "difficulty": 3 },
+        { "title": "Field Emission", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_21_T02",
+      "title": "Photoelectric Effect",
+      "subtopics": [
+        { "title": "Fundamental Laws of Photoelectric Effect", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_21_T03",
+      "title": "Experimental Study of Photo Electric Effect",
+      "subtopics": [
+        { "title": "Kinetic Energies of Electrons Reaching Anode", "difficulty": 3 },
+        { "title": "Reversed Potential Across Discharge Tube", "difficulty": 3 },
+        { "title": "Cut off Potential or Stopping Potential", "difficulty": 3 },
+        { "title": "Effect of Change in Frequency of Light on Stopping Potential", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_21_T04",
+      "title": "No. of Photon Emitted by Source Per Second",
+      "subtopics": [
+        { "title": "No. of Photon Emitted by Source Per Second", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_21_T05",
+      "title": "Intensity of Light due to a Light Source",
+      "subtopics": [
+        { "title": "Photon Flux in a Light Beam", "difficulty": 3 },
+        { "title": "Photon Density in a Light Beam", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_21_T06",
+      "title": "Wave Particle Duality",
+      "subtopics": [
+        { "title": "Momentum of a Photon", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_21_T07",
+      "title": "De-Broglie’s Hypothesis",
+      "subtopics": [
+        { "title": "Explanation of Bohr’s Second Postulate", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_21_T08",
+      "title": "Radiation Pressure",
+      "subtopics": [
+        { "title": "Force Exerted by a Light Beam on a Surface", "difficulty": 3 },
+        { "title": "Force Exerted on any Object in the Path of a Light Beam", "difficulty": 3 },
+        { "title": "Force Exerted by a Light Beam at Oblique Incidence", "difficulty": 4 },
+        { "title": "Recoiling of an Atom Due to Electron Transition", "difficulty": 4 },
+        { "title": "Variation in Wavelength of Emitted Photon with Motion of Atom", "difficulty": 5 },
+        { "title": "Variation in Wavelength of Photon During Reflection", "difficulty": 4 }
+      ]
+    }
+  ]
+}

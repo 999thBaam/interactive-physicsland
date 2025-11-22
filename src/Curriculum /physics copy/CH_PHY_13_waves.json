@@ -1,0 +1,141 @@
+{
+  "id": "CH_PHY_13",
+  "title": "Waves",
+  "topics": [
+    {
+      "id": "CH_PHY_13_T01",
+      "title": "Mechanical Waves",
+      "subtopics": [
+        { "title": "Different Types of Mechanical Waves", "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "CH_PHY_13_T02",
+      "title": "Simple Harmonic Wave Equation",
+      "subtopics": [
+        { "title": "Velocity and Acceleration of Medium Particle", "difficulty": 3 },
+        { "title": "Phase Difference and Path Difference", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_13_T03",
+      "title": "Sound Waves",
+      "subtopics": [
+        { "title": "Basics of Sound Waves", "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "CH_PHY_13_T04",
+      "title": "Velocity of Waves",
+      "subtopics": [
+        { "title": "Wave Speed on Stretched String", "difficulty": 3 },
+        { "title": "Wave Speed Using Newton's Second Law", "difficulty": 4 },
+        { "title": "Velocity of Sound in Solids", "difficulty": 3 },
+        { "title": "Velocity of Longitudinal Waves in Fluids/Gases", "difficulty": 3 },
+        { "title": "Newton's Formula for Sound Speed", "difficulty": 3 },
+        { "title": "Laplace Correction", "difficulty": 3 },
+        { "title": "Effect of Temperature on Sound Speed", "difficulty": 2 },
+        { "title": "Effect of Pressure on Sound Speed", "difficulty": 2 },
+        { "title": "Effect of Humidity on Sound Speed", "difficulty": 2 },
+        { "title": "Effect of Wind on Sound Speed", "difficulty": 2 },
+        { "title": "Velocity in Slinky Spring", "difficulty": 3 },
+        { "title": "Velocity of Torsional Waves in Rod", "difficulty": 4 },
+        { "title": "Surface Waves in Liquid", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_13_T05",
+      "title": "Superposition and Interference",
+      "subtopics": [
+        { "title": "Application of Superposition Principle", "difficulty": 3 },
+        { "title": "Analytical Treatment of Interference", "difficulty": 4 },
+        { "title": "Interference of Two Coherent Waves", "difficulty": 4 },
+        { "title": "Condition on Path Difference", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_13_T06",
+      "title": "Wave Intensity",
+      "subtopics": [
+        { "title": "Wave Intensity in Interference", "difficulty": 4 },
+        { "title": "Power and Energy Density of Transverse Wave", "difficulty": 4 },
+        { "title": "Quincke's Tube", "difficulty": 4 },
+        { "title": "Seebeck's Tube", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_13_T07",
+      "title": "Special Wave Types",
+      "subtopics": [
+        { "title": "Compression Waves", "difficulty": 3 },
+        { "title": "Spherical and Cylindrical Waves Intensity", "difficulty": 4 },
+        { "title": "Equation of Spherical and Cylindrical Waves", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_13_T08",
+      "title": "Sound Level Measurement",
+      "subtopics": [
+        { "title": "Comparison of Loudness Levels", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_13_T09",
+      "title": "Stationary and Standing Waves",
+      "subtopics": [
+        { "title": "Equations for Stationary Waves", "difficulty": 4 },
+        { "title": "Particle Velocity and Acceleration in Stationary Wave", "difficulty": 4 },
+        { "title": "Normal Modes on Clamped String", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_13_T10",
+      "title": "Resonance and Experiments",
+      "subtopics": [
+        { "title": "Resonance in Clamped String", "difficulty": 4 },
+        { "title": "Sonometer", "difficulty": 3 },
+        { "title": "Composite String Vibrations", "difficulty": 4 },
+        { "title": "Melde's Experiment", "difficulty": 4 },
+        { "title": "Energy in Stationary String Waves", "difficulty": 4 },
+        { "title": "Vibrations of Clamped Rod", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_13_T11",
+      "title": "Air Column and Organ Pipes",
+      "subtopics": [
+        { "title": "Closed Organ Pipe", "difficulty": 3 },
+        { "title": "Open Organ Pipe", "difficulty": 3 },
+        { "title": "Natural Oscillations of Organ Pipes", "difficulty": 3 },
+        { "title": "Kundt's Tube", "difficulty": 4 },
+        { "title": "Resonance Tube", "difficulty": 3 },
+        { "title": "End Correction in Organ Pipes", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_13_T12",
+      "title": "Beats, Doppler Effect and Shock Waves",
+      "subtopics": [
+        { "title": "Echo", "difficulty": 2 },
+        { "title": "Beats", "difficulty": 3 },
+        { "title": "Doppler Effect: Stationary Source & Observer", "difficulty": 3 },
+        { "title": "Doppler Effect: Stationary Source & Moving Observer", "difficulty": 3 },
+        { "title": "Doppler Effect: Moving Source & Stationary Observer", "difficulty": 4 },
+        { "title": "Doppler Effect: Moving Source & Moving Observer", "difficulty": 4 },
+        { "title": "Doppler Effect in Reflected Sound", "difficulty": 4 },
+        { "title": "Doppler Effect for Accelerated Motion", "difficulty": 5 },
+        { "title": "Doppler Effect Not in Same Line", "difficulty": 5 },
+        { "title": "Doppler Effect in Light", "difficulty": 4 },
+        { "title": "Applications of Doppler Effect in Light", "difficulty": 4 },
+        { "title": "Shock Waves", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_13_T13",
+      "title": "Reflection and Refraction of Waves",
+      "subtopics": [
+        { "title": "Reflection of Wave Pulse on Stretched String", "difficulty": 3 }
+      ]
+    }
+  ]
+}

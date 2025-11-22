@@ -1,0 +1,126 @@
+{
+  "id": "CH_PHY_02",
+  "title": "Forces and Newton’s Laws of Motion",
+  "topics": [
+    {
+      "id": "CH_PHY_02_T01",
+      "title": "Introduction to Forces",
+      "subtopics": [
+        {
+          "title": "Force and Superposition",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "CH_PHY_02_T02",
+      "title": "Newton’s Laws of Motion",
+      "subtopics": [
+        {
+          "title": "Newton’s First Law",
+          "difficulty": 1
+        },
+        {
+          "title": "Newton’s Second Law",
+          "difficulty": 2
+        },
+        {
+          "title": "Newton’s Third Law",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "CH_PHY_02_T03",
+      "title": "Applications of Newton’s Laws",
+      "subtopics": [
+        {
+          "title": "External and Internal Forces",
+          "difficulty": 2
+        },
+        {
+          "title": "Normal Contact Force",
+          "difficulty": 2
+        },
+        {
+          "title": "Tension in a String",
+          "difficulty": 3
+        },
+        {
+          "title": "Application of Forces in Newton’s Second Law",
+          "difficulty": 4
+        }
+      ]
+    },
+    {
+      "id": "CH_PHY_02_T04",
+      "title": "Static Equilibrium",
+      "subtopics": [
+        {
+          "title": "Torque",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "CH_PHY_02_T05",
+      "title": "Pseudo Force",
+      "subtopics": [
+        {
+          "title": "Inertial & Non-Inertial Frames",
+          "difficulty": 4
+        },
+        {
+          "title": "Requirement of Pseudo Force",
+          "difficulty": 4
+        },
+        {
+          "title": "Concept of a Weighing Machine",
+          "difficulty": 3
+        },
+        {
+          "title": "Concept of a Spring Balance",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "CH_PHY_02_T06",
+      "title": "Friction",
+      "subtopics": [
+        {
+          "title": "Pulling vs Pushing on Rough Surfaces",
+          "difficulty": 3
+        },
+        {
+          "title": "Friction Between Pulley and String",
+          "difficulty": 4
+        },
+        {
+          "title": "Conditions for Sliding",
+          "difficulty": 4
+        }
+      ]
+    },
+    {
+      "id": "CH_PHY_02_T07",
+      "title": "Spring Force",
+      "subtopics": [
+        {
+          "title": "Force Constant of a Spring",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "CH_PHY_02_T08",
+      "title": "Breaking of Supports",
+      "subtopics": [
+        {
+          "title": "Failure of Supports Under Load",
+          "difficulty": 3
+        }
+      ]
+    }
+  ]
+}

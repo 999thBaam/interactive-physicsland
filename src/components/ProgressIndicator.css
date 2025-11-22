@@ -1,0 +1,107 @@
+.progress-indicator {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    width: 300px;
+    background: rgba(10, 26, 47, 0.95);
+    border: 1px solid var(--electric-cyan);
+    border-radius: var(--radius-md);
+    padding: var(--space-4);
+    backdrop-filter: blur(10px);
+    box-shadow: var(--shadow-blueprint);
+    z-index: 50;
+}
+
+.progress-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-3);
+}
+
+.progress-title {
+    font-size: var(--text-sm);
+    margin: 0;
+}
+
+.overall-percentage {
+    font-size: var(--text-2xl);
+    font-weight: 600;
+    color: var(--electric-cyan);
+    font-family: var(--font-mono);
+}
+
+.overall-progress {
+    margin-bottom: var(--space-4);
+}
+
+.progress-stats {
+    font-size: var(--text-xs);
+    margin-top: var(--space-2);
+    text-align: right;
+}
+
+.district-progress-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.district-progress-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-2);
+    border-radius: var(--radius-sm);
+    background: rgba(13, 27, 42, 0.5);
+    transition: background var(--transition-base);
+}
+
+.district-progress-item:hover {
+    background: rgba(13, 27, 42, 0.8);
+}
+
+.district-info {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    flex: 1;
+}
+
+.district-color-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.district-name {
+    font-size: var(--text-xs);
+    color: var(--blueprint-gray);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.district-stats {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    flex-shrink: 0;
+}
+
+.progress-bar.small {
+    width: 60px;
+    height: 3px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .progress-indicator {
+        width: calc(100% - 40px);
+        max-width: 300px;
+    }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "CH_PHY_07",
+  "title": "Fluid Mechanics",
+  "topics": [
+    {
+      "id": "CH_PHY_07_T01",
+      "title": "Pressure Basics",
+      "subtopics": [
+        { "title": "Concept of Pressure", "difficulty": 1 }
+      ]
+    },
+    {
+      "id": "CH_PHY_07_T02",
+      "title": "Pressure in Static Fluids",
+      "subtopics": [
+        { "title": "Force on Side Wall of a Vessel", "difficulty": 2 },
+        { "title": "Average Pressure on Side Wall", "difficulty": 2 },
+        { "title": "Torque on Side Wall Due to Fluid Pressure", "difficulty": 3 },
+        { "title": "Force on Side Walls of a Random Container", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_07_T03",
+      "title": "Archimedes' Principle",
+      "subtopics": [
+        { "title": "Principle and Applications", "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "CH_PHY_07_T04",
+      "title": "Pascal's Principle",
+      "subtopics": [
+        { "title": "Pressure at Different Levels of Liquid", "difficulty": 2 },
+        { "title": "Hydraulic Lift", "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "CH_PHY_07_T05",
+      "title": "Pressure in Accelerated Frames",
+      "subtopics": [
+        { "title": "Pressure Distribution in Accelerated Fluid", "difficulty": 3 },
+        { "title": "Pressure Distribution in Closed Container", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_07_T06",
+      "title": "Fluid Dynamics",
+      "subtopics": [
+        { "title": "Streamlines", "difficulty": 2 },
+        { "title": "Laminar vs Turbulent Flow", "difficulty": 3 },
+        { "title": "Equation of Continuity", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_07_T07",
+      "title": "Bernoulli's Theorem",
+      "subtopics": [
+        { "title": "Bernoulli's Equation", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_07_T08",
+      "title": "Applications of Bernoulli’s Theorem",
+      "subtopics": [
+        { "title": "Pitot Tube", "difficulty": 3 },
+        { "title": "Venturimeter", "difficulty": 3 },
+        { "title": "Torcecelli’s Theorem", "difficulty": 3 },
+        { "title": "Freely Falling Liquid", "difficulty": 2 },
+        { "title": "Reaction Force Due to Ejection of Water", "difficulty": 4 }
+      ]
+    }
+  ]
+}

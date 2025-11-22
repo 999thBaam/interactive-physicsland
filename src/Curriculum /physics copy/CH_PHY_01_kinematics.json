@@ -1,0 +1,128 @@
+{
+    "id": "CH_PHY_01",
+    "title": "Kinematics",
+    "topics": [
+        {
+            "id": "CH_PHY_01_T01",
+            "title": "Basics of Motion",
+            "subtopics": [
+                {
+                    "title": "Speed",
+                    "difficulty": 1
+                },
+                {
+                    "title": "Average Velocity",
+                    "difficulty": 2
+                },
+                {
+                    "title": "Instantaneous Velocity",
+                    "difficulty": 2
+                },
+                {
+                    "title": "Variation in Instantaneous Velocity",
+                    "difficulty": 3
+                },
+                {
+                    "title": "Acceleration",
+                    "difficulty": 2
+                },
+                {
+                    "title": "Speed Equations",
+                    "difficulty": 2
+                },
+                {
+                    "title": "Uniformly Accelerated Motion",
+                    "difficulty": 3
+                },
+                {
+                    "title": "Free Fall",
+                    "difficulty": 2
+                }
+            ]
+        },
+        {
+            "id": "CH_PHY_01_T02",
+            "title": "Graphical Interpretation of Motion",
+            "subtopics": [
+                {
+                    "title": "Displacement vs Time Graph",
+                    "difficulty": 3
+                },
+                {
+                    "title": "Velocity vs Time Graph",
+                    "difficulty": 3
+                }
+            ]
+        },
+        {
+            "id": "CH_PHY_01_T03",
+            "title": "Motion with Time and Displacement Dependence",
+            "subtopics": [
+                {
+                    "title": "General Motion Cases",
+                    "difficulty": 4
+                }
+            ]
+        },
+        {
+            "id": "CH_PHY_01_T04",
+            "title": "Relative Motion",
+            "subtopics": [
+                {
+                    "title": "River Flow Cases",
+                    "difficulty": 4
+                },
+                {
+                    "title": "Rainfall Cases",
+                    "difficulty": 4
+                }
+            ]
+        },
+        {
+            "id": "CH_PHY_01_T05",
+            "title": "Motion in Two Dimensions",
+            "subtopics": [
+                {
+                    "title": "Two-Dimensional Acceleration",
+                    "difficulty": 3
+                },
+                {
+                    "title": "Trajectory of a Particle",
+                    "difficulty": 4
+                }
+            ]
+        },
+        {
+            "id": "CH_PHY_01_T06",
+            "title": "Projectile Motion",
+            "subtopics": [
+                {
+                    "title": "Projectile on Inclined Plane",
+                    "difficulty": 5
+                },
+                {
+                    "title": "Coordinate Geometry Method",
+                    "difficulty": 4
+                }
+            ]
+        },
+        {
+            "id": "CH_PHY_01_T07",
+            "title": "Constraint Motion",
+            "subtopics": [
+                {
+                    "title": "Pulley and Wedge Constraints",
+                    "difficulty": 5
+                },
+                {
+                    "title": "Step Pulley Constraints",
+                    "difficulty": 5
+                },
+                {
+                    "title": "Wedge Constraints",
+                    "difficulty": 5
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "CH_PHY_09",
+  "title": "Kinetic Theory of Gases and Gas Laws",
+  "topics": [
+    {
+      "id": "CH_PHY_09_T01",
+      "title": "Postulates of Kinetic Theory",
+      "subtopics": [
+        { "title": "Postulates of Kinetic Theory of Gases", "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "CH_PHY_09_T02",
+      "title": "Gas Laws",
+      "subtopics": [
+        { "title": "Boyle's Law", "difficulty": 1 },
+        { "title": "Charles and Gay-Lussac's Law", "difficulty": 1 },
+        { "title": "Ideal Gas Law", "difficulty": 2 },
+        { "title": "Avogadro's Number and Avogadro Hypothesis", "difficulty": 2 },
+        { "title": "Dalton's Law of Partial Pressures", "difficulty": 2 },
+        { "title": "Different Forms of Ideal Gas Law", "difficulty": 2 },
+        { "title": "Real Gases and Change of Phase", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_09_T03",
+      "title": "Pressure of Air",
+      "subtopics": [
+        { "title": "Barometric Relation", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_09_T04",
+      "title": "Distribution of Molecular Speeds",
+      "subtopics": [
+        { "title": "Different Speeds for Molecules of a Gas", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_09_T05",
+      "title": "Gas Pressure and Momentum",
+      "subtopics": [
+        { "title": "Pressure Exerted by a Gas", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_09_T06",
+      "title": "Kinetic Energy of Gas Molecules",
+      "subtopics": [
+        { "title": "Kinetic Energy of Gas Molecules", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_09_T07",
+      "title": "Temperature at Molecular Level",
+      "subtopics": [
+        { "title": "Microscopic Interpretation of Temperature", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_09_T08",
+      "title": "Degrees of Freedom and Equipartition",
+      "subtopics": [
+        { "title": "Degrees of Freedom and Equipartition of Energy", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_09_T09",
+      "title": "Internal Energy of Gas",
+      "subtopics": [
+        { "title": "Internal Energy of a Gas", "difficulty": 3 },
+        { "title": "Degrees of Freedom and Internal Energy for Different Gases", "difficulty": 4 },
+        { "title": "Equivalent Degrees of Freedom for Gaseous Mixture", "difficulty": 4 },
+        { "title": "Mixing of Gases at Constant Volume", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_09_T10",
+      "title": "Transport Phenomena",
+      "subtopics": [
+        { "title": "Path of Molecules and Mean Free Path", "difficulty": 3 },
+        { "title": "Vander Waals Gas Equation", "difficulty": 4 },
+        { "title": "Diffusion", "difficulty": 3 }
+      ]
+    }
+  ]
+}

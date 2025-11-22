@@ -1,0 +1,80 @@
+{
+  "id": "CH_PHY_10",
+  "title": "Thermodynamics Laws and Specific Heats of Gases",
+  "topics": [
+    {
+      "id": "CH_PHY_10_T01",
+      "title": "Zeroth Law",
+      "subtopics": [
+        { "title": "Thermal Equilibrium and Zeroth Law of Thermodynamics", "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "CH_PHY_10_T02",
+      "title": "First Law of Thermodynamics",
+      "subtopics": [
+        { "title": "Specific Heat Capacities of Gases", "difficulty": 3 },
+        { "title": "Heating of a Gas and Work Done", "difficulty": 3 },
+        { "title": "Change in Internal Energy on Heating", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_10_T03",
+      "title": "Indicator Diagram and Cyclic Processes",
+      "subtopics": [
+        { "title": "Properties of an Indicator Diagram", "difficulty": 3 },
+        { "title": "State Variables and Path Variables", "difficulty": 3 },
+        { "title": "Cyclic Processes", "difficulty": 3 },
+        { "title": "Positive and Negative Cycles", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_10_T04",
+      "title": "Molar Specific Heats",
+      "subtopics": [
+        { "title": "Molar Heat Capacity at Constant Volume (Cv)", "difficulty": 3 },
+        { "title": "Molar Heat Capacity at Constant Pressure (Cp)", "difficulty": 3 },
+        { "title": "Ratio of Heat Capacities", "difficulty": 3 },
+        { "title": "Ratio of Specific Heats for Gas Mixture", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_10_T05",
+      "title": "Thermodynamic Processes",
+      "subtopics": [
+        { "title": "Isochoric (Isometric) Process", "difficulty": 2 },
+        { "title": "Isobaric Process", "difficulty": 2 },
+        { "title": "Isothermal Process", "difficulty": 3 },
+        { "title": "Adiabatic Process", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_10_T06",
+      "title": "Free Expansion",
+      "subtopics": [
+        { "title": "Free Expansion of a Gas", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_10_T07",
+      "title": "Polytropic Process",
+      "subtopics": [
+        { "title": "Polytropic Process", "difficulty": 4 },
+        { "title": "Standard Processes as Special Cases", "difficulty": 4 },
+        { "title": "Indicator Diagram for Polytropic Process", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_10_T08",
+      "title": "Second Law of Thermodynamics",
+      "subtopics": [
+        { "title": "Reversible Processes", "difficulty": 3 },
+        { "title": "Heat Engines", "difficulty": 3 },
+        { "title": "Thermal Efficiency of Heat Engine", "difficulty": 4 },
+        { "title": "Refrigerators", "difficulty": 4 },
+        { "title": "Statements of Second Law", "difficulty": 4 },
+        { "title": "Carnot Cycle", "difficulty": 5 }
+      ]
+    }
+  ]
+}

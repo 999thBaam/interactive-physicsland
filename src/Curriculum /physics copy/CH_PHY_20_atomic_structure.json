@@ -1,0 +1,88 @@
+{
+  "id": "CH_PHY_20",
+  "title": "Atomic Physics",
+  "subtopics": [
+    {
+      "id": "CH_PHY_20_T01",
+      "title": "A Brief History to Atomic Physics",
+      "subtopics": [
+        { "title": "A Brief History to Atomic Physics", "difficulty": 1 }
+      ]
+    },
+    {
+      "id": "CH_PHY_20_T02",
+      "title": "Thomson’s Atomic Model",
+      "subtopics": [
+        { "title": "Thomson’s Atomic Model", "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "CH_PHY_20_T03",
+      "title": "Rutherford’s Atomic Model",
+      "subtopics": [
+        { "title": "Rutherford’s Atomic Model", "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "CH_PHY_20_T04",
+      "title": "Bohr’s Model of an Atom",
+      "subtopics": [
+        { "title": "First Postulate", "difficulty": 2 },
+        { "title": "Second Postulate", "difficulty": 3 },
+        { "title": "Third Postulate", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_20_T05",
+      "title": "Properties of Electron in Bohr’s Atomic Model",
+      "subtopics": [
+        { "title": "Radius of nth Orbit in Bohr Model", "difficulty": 3 },
+        { "title": "Velocity of Electron in nth Bohr’s Orbit", "difficulty": 3 },
+        { "title": "Angular Velocity of Electron in nth Bohr’s Orbit", "difficulty": 3 },
+        { "title": "Frequency of Electron in nth Bohr’s Orbit", "difficulty": 3 },
+        { "title": "Time Period of Electron in nth Bohr’s Orbit", "difficulty": 3 },
+        { "title": "Current in nth Bohr’s Orbit", "difficulty": 4 },
+        { "title": "Magnetic Induction at the Nucleus Due to nth Orbit", "difficulty": 4 },
+        { "title": "Magnetic Moment of the nth Bohr’s Orbit", "difficulty": 4 },
+        { "title": "Energy of Electron in nth Orbit", "difficulty": 3 },
+        { "title": "Energies of Different Energy Level in Hydrogenic Atoms", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_20_T06",
+      "title": "Excitation and Ionization of an Atom",
+      "subtopics": [
+        { "title": "Frequency and Wavelength of Emitted Radiation", "difficulty": 3 },
+        { "title": "Number of Lines Emitted During De-excitation of an Atom", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_20_T07",
+      "title": "The Hydrogen Spectrum",
+      "subtopics": [
+        { "title": "Spectral Series of Hydrogen Atom", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "CH_PHY_20_T08",
+      "title": "Effect of Mass of Nucleus on Bohr Model",
+      "subtopics": [
+        { "title": "Effect of Mass of Nucleus on Bohr Model", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_20_T09",
+      "title": "Use of Bohr Model to Define Hypothetical Atomic Energy Levels",
+      "subtopics": [
+        { "title": "Hypothetical Atomic Energy Levels using Bohr Model", "difficulty": 4 }
+      ]
+    },
+    {
+      "id": "CH_PHY_20_T10",
+      "title": "Atomic Collisions",
+      "subtopics": [
+        { "title": "Atomic Collisions", "difficulty": 4 }
+      ]
+    }
+  ]
+}
